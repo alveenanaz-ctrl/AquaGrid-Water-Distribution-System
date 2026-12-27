@@ -82,4 +82,4 @@ Total Distance: 7
 ## 👩‍💻 Author
 
 **Alveena Naz**, Software Engineering student at COMSATS University Islamabad 
-[LinkedIn](https://linkedin.com/in/alveena-naz-34293b27a) · [GitHub](https://github.com/alveenanaz-ctrl)
+[LinkedIn](https://linkedin.com/in/alveenanaz-34293b27a) · [GitHub](https://github.com/alveenanaz-ctrl)
