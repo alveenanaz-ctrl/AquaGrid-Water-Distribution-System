@@ -131,7 +131,7 @@ public:
     // Activate or deactivate a pipeline // TC (V+E)
     bool setPipelineStatus(int pipelineID, bool status) {
         for (int i = 0; i < totalNodes; i++) {
-            for (Pipeline p : adjacencyList[i]) {
+            for (Pipeline &p : adjacencyList[i]) {
                 if (p.pipelineID == pipelineID) {
                     p.isActive = status;
                     return true;
@@ -186,7 +186,7 @@ public:
         return &adjacencyList[index];
     }
     // Get pipeline information by ID // TC (V+E)
-    bool getPipelineByID(int pipelineID, Pipeline result){
+    bool getPipelineByID(int pipelineID, Pipeline &result){
         for (int i = 0; i < totalNodes; i++) {
             for (Pipeline p : adjacencyList[i]) {
                 if (p.pipelineID == pipelineID) {
