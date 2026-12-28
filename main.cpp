@@ -233,7 +233,7 @@ public:
                 double availableWater;
                 cout << "Enter Available Water: ";
                 cin >> availableWater;
-                double allocated = allocator.allocateWater(demandManager, availableWater);
+                double allocated = allocator.allocateWater(graph, demandManager, availableWater);
                 if (allocated != -1)
                 {
                     cout << "Total Water Allocated: " << allocated << endl;
